@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utility classes */
+.shadow-soft {
+  shadow-color: rgba(0, 0, 0, 0.1);
+  shadow-offset: 0 2px 4px;
+  shadow-radius: 6px;
+  elevation: 3;
+}
+
+.shadow-medium {
+  shadow-color: rgba(0, 0, 0, 0.15);
+  shadow-offset: 0 4px 8px;
+  shadow-radius: 12px;
+  elevation: 5;
+}
+
+.shadow-strong {
+  shadow-color: rgba(0, 0, 0, 0.2);
+  shadow-offset: 0 8px 16px;
+  shadow-radius: 20px;
+  elevation: 8;
+}

@@ -38,7 +38,7 @@ This is a newly initialized repository. The initial task is to establish project
 ## Project Overview
 
 ### Purpose
-*To be defined - repository name suggests "bargen" may be a bar chart generator or similar tool*
+*Bargen is a tool to generate barcode based on the fields string user entered.*
 
 ### Tech Stack
 *To be determined based on project requirements*

@@ -1,0 +1,3 @@
+Web Bundling failed 4ms C:\Users\e700513\mine\app\bargen\node_modules\expo-router\entry.js (1 module)
+error: node_modules\expo-router\entry.js: Cannot find module 'babel-plugin-module-resolver'
+Require stack:
